@@ -1,0 +1,26 @@
+# Ambiente virtual
+venv/
+.env
+.env.*
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Python
+__pycache__/
+*.pyc
+
+# Migrations (opcional)
+**/migrations/
+!**/migrations/__init__.py
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+
+midia/
